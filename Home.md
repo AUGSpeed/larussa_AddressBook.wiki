@@ -26,12 +26,14 @@ There are no algorithms or data structures in this class.
 
 [JavaDoc](http://csweb01.csueastbay.edu/~fr5826/addressBook/allclasses-index.html)
 
-# Section C: UML/Design: contains the following
-## C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
+# Section C: UML/Design: 
+
+## C.1) UML Class Hierarchy Diagram:
 
 ![UML](images/UML.jpg)
 
-# Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
+# Section D: Working Screenshots: 
+
 ## D.1) Work Instance 1:
 
 ![Screenshot1](images/Capture10.PNG)
@@ -55,7 +57,9 @@ There are no algorithms or data structures in this class.
 ![Screenshot10](images/Capture19.PNG)
 ![Screenshot11](images/Capture20.PNG)
 
-# Section E: Commit History Screen shos showing the GitHub repository commits, Show Code tree
+# Section E:
+
+![Screenshot12](images/Capture21.PNG)
 
 # Section F:
 
