@@ -55,6 +55,8 @@ There are no algorithms or data structures in this class.
 ![Screenshot10](images/Capture19.PNG)
 ![Screenshot11](images/Capture20.PNG)
 
-# Section E: Commit Hisotry Screen shos showing the GitHub repository commits, Show Code tree
+# Section E: Commit History Screen shos showing the GitHub repository commits, Show Code tree
 
-# Section F: Demonstrate ProjectCreate YouTUBE video and give link in this section
+# Section F:
+
+https://youtu.be/aJTN9ARU0pk
