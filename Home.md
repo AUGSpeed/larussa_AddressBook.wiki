@@ -60,6 +60,7 @@ There are no algorithms or data structures in this class.
 # Section E:
 
 ![Screenshot12](images/Capture21.PNG)
+![Screenshot13](images/Capture22.PNG)
 
 # Section F:
 
